@@ -1,0 +1,8 @@
+Browser chrome
+Url http://49.249.29.4:8091
+Username rmgyantra
+Password rmgy@9999
+
+Db_url jdbc:mysql://49.249.29.4:3307/ninza_hrm
+Db_username root@%
+Db_password root
